@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+import 'react-device-frameset/styles/marvel-devices.min.css';
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
